@@ -1,26 +1,20 @@
-# Política Privacidade
+# Política de Privacidade
 
-A sua privacidade é importante para nós. É política do Ranking Vôlei respeitar a sua privacidade em relação a qualquer informação sua que possamos coletar no site Ranking Vôlei, e outros sites que possuímos e operamos.
+Esse documento descreve os dados coletados pelo aplicativo "Ranking Vôlei". Ao usar esse aplicativo, o usuário consente com a Política de Privacidade.
 
-Solicitamos informações pessoais apenas quando realmente precisamos delas para lhe fornecer um serviço. Fazemo-lo por meios justos e legais, com o seu conhecimento e consentimento. Também informamos por que estamos coletando e como será usado.
+## Rankings
 
-Apenas retemos as informações coletadas pelo tempo necessário para fornecer o serviço solicitado. Quando armazenamos dados, protegemos dentro de meios comercialmente aceitáveis ​​para evitar perdas e roubos, bem como acesso, divulgação, cópia, uso ou modificação não autorizados.
+Todos os ranking criados pelos usuários são salvos somente no armazenamento interno do aplicativo, eles não podem ser acessados por outros dispostivos e aplicativos. A única forma de acessá-los é utilizando o aplicativo.
 
-Não compartilhamos informações de identificação pessoal publicamente ou com terceiros, exceto quando exigido por lei.
+O aplicativo não compartilha as informações do ranking para nenhuma empresa terceira ou ferramenta externa, tudo permanece no armazenamento interno. O usuário pode compartilhar os rankings por outros aplicativos, ficando como responsabilidade do próprio usuário ao expor essa informação em outras plataformas e para outras pessoas.
 
-O nosso site pode ter links para sites externos que não são operados por nós. Esteja ciente de que não temos controle sobre o conteúdo e práticas desses sites e não podemos aceitar responsabilidade por suas respectivas políticas de privacidade.
+## Dados coletados
 
-Você é livre para recusar a nossa solicitação de informações pessoais, entendendo que talvez não possamos fornecer alguns dos serviços desejados.
+O único dado sensível coletado por esse aplicativo são os nomes dos participantes do ranking para ser possível do professor identificar posteriormente qual foi a pontuação do aluno ao finalizar o ranking.
 
-O uso continuado de nosso site será considerado como aceitação de nossas práticas em torno de privacidade e informações pessoais. Se você tiver alguma dúvida sobre como lidamos com dados do usuário e informações pessoais, entre em contacto connosco.
 
-## Compromisso do Usuário
+## Contato
 
-O usuário se compromete a fazer uso adequado dos conteúdos e da informação que o Ranking Vôlei oferece no site e com caráter enunciativo, mas não limitativo:
-A) Não se envolver em atividades que sejam ilegais ou contrárias à boa fé a à ordem pública;
-B) Não difundir propaganda ou conteúdo de natureza racista, xenofóbica, jogos de sorte ou azar, qualquer tipo de pornografia ilegal, de apologia ao terrorismo ou contra os direitos humanos;
-C) Não causar danos aos sistemas físicos (hardwares) e lógicos (softwares) do Ranking Vôlei, de seus fornecedores ou terceiros, para introduzir ou disseminar vírus informáticos ou quaisquer outros sistemas de hardware ou software que sejam capazes de causar danos anteriormente mencionados.
-
-## Mais informações
-
-Esperemos que esteja esclarecido e, como mencionado anteriormente, se houver algo que você não tem certeza se precisa ou não, geralmente é mais seguro deixar os cookies ativados, caso interaja com um dos recursos que você usa em nosso site.Esta política é efetiva a partir de 10 de Setembro de 2025 às 00:59
+Maria Eduarda de Melo Hang
+E-mail: maria.eduarda.melo.hang@gmail.com
+Esse aplicativo foi desenvolvido pela Maria Eduarda de Melo Hang.
